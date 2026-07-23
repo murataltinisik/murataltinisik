@@ -9,7 +9,7 @@ Building scalable software, designing maintainable architectures and continuousl
 <br>
 
 <p>
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=900&lines=Full+Stack+Software+Engineer;Backend+%26+System+Architecture;Cyber+Security+Enthusiast;Open+Source+Developer;Always+Learning." />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;Backend+%26+System+Architecture;Cyber+Security+Enthusiast;Open+Source+Developer;Always+Learning." />
 </p>
 
 <p>
