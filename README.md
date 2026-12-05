@@ -67,7 +67,7 @@ In-house software I build and maintain, used every day at ALTINGROSS. The source
 
 Themeable **React + Tailwind** component library with an editorial design system.
 
-- **74** documented components
+- **93** documented components
 - Glass surfaces and theming
 - Portal-safe overlays (modals, popovers, tooltips)
 
@@ -161,7 +161,6 @@ Plus 30+ Udemy courses alongside these programs.
 ## 🎯 Currently Learning
 
 ```text
-→ Cryptology           math foundations and applied cryptography
 → Cyber Security       offensive and defensive basics, secure coding
 → IT Systems           Linux, networking, system administration
 → Algorithms           intermediate to advanced problems, pushed weekly
